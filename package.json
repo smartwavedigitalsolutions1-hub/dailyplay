@@ -1,0 +1,1 @@
+{"description":"DailyPlay USA - daily word and quiz games with streaks and leaderboard","devDependencies":{"wrangler":"^4.0.0"},"name":"dailyplay","private":true,"scripts":{"deploy":"wrangler deploy"},"version":"1.0.0"}

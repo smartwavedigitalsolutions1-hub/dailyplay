@@ -1,0 +1,8 @@
+name = "dailyplay"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+# Player scores / streaks / leaderboard. Cloudflare creates this KV namespace on first deploy.
+[[kv_namespaces]]
+binding = "GAME"
