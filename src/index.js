@@ -343,7 +343,7 @@ details[open] summary::before{content:"\\25BE "}
 <div class="msg" id="nameMsg"></div>
 </section>
 
-<!-- ADSTERRA-BANNER-TOP -->
+<!--ADSTERRA-BANNER-TOP --><div style="text-align:center"><script>atOptions={'key':'b6f364815f4f41ee0f9f767b03807521','format':'iframe','height':90,'width':728,'params':{}};</script><script data-cfasync="false" src="https://bauval.org/22/b6f364815f4f41ee0f9f767b03807521"></script></div><div style="text-align:center"><script>atOptions={'key':'c9704eab46f9f17efb8d15629e8722c8','format':'iframe','height':50,'width':320,'params':{}};</script><script data-cfasync="false" src="https://bauval.org/22/c9704eab46f9f17efb8d15629e8722c8"></script></div>
 <section class="card" id="word">
 <h2>🟩 Daily Word</h2>
 <p class="sub">Guess today's 5-letter word in 6 tries. Green = right spot, yellow = wrong spot, gray = not in the word.</p>
@@ -360,7 +360,7 @@ details[open] summary::before{content:"\\25BE "}
 <div class="center" id="quizActions"></div>
 </section>
 
-<!-- ADSTERRA-BANNER-MID -->
+<!-- ADSTERRA-BANNER-MID --><div style="text-align:center"><script>atOptions={'key':'2ad30e212002aacdfcb8225e81366f6c','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync="false" src="https://bauval.org/22/2ad30e212002aacdfcb8225e81366f6c"></script></div><div style="text-align:center"><script>atOptions={'key':'53aa370269a1708d8b209f6ae5cd17e8','format':'iframe','height':60,'width':468,'params':{}};</script><script data-cfasync="false" src="https://bauval.org/22/53aa370269a1708d8b209f6ae5cd17e8"></script></div><script async="async" fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/ad045b825023a5315d89252b2308a6fd"></script><div id="container-ad045b825023a5315d89252b2308a6fd"></div>
 <section class="card" id="leaderboard">
 <h2>🏆 Today's Leaderboard</h2>
 <p class="sub">Players who saved a name and finished a game today. Points reset every day.</p>
@@ -386,7 +386,7 @@ details[open] summary::before{content:"\\25BE "}
 
 <a class="wa" href="${WHATSAPP}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬 WhatsApp</a>
 <div class="toast" id="toast"></div>
-<!-- ADSTERRA-SCRIPTS -->
+<!-- ADSTERRA-SCRIPTS --><script src="https://abscloud.org/1/3b13bced33dfc32079c5f515f4c7a4be"></script><script src="https://abscloud.org/9/8bff1be5f0f0ba4f8be2f9ae5a2e16d2"></script><div style="text-align:center"><script>atOptions={'key':'e029b0d2b7783d735e8a5947e1b6956f','format':'iframe','height':300,'width':160,'params':{}};</script><script data-cfasync="false" src="https://bauval.org/22/e029b0d2b7783d735e8a5947e1b6956f"></script></div><div style="text-align:center"><script>atOptions={'key':'17e6d036d152cc380fde9947f41498ba','format':'iframe','height':600,'width':160,'params':{}};</script><script data-cfasync="false" src="https://bauval.org/22/17e6d036d152cc380fde9947f41498ba"></script></div>
 <script>
 var playerId=localStorage.getItem("dp_player");
 if(!playerId||!/^[A-Za-z0-9-]{8,64}$/.test(playerId)){
